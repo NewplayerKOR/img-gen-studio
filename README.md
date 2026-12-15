@@ -118,6 +118,15 @@ API 키 등록·연결 테스트·삭제, 새 프로젝트 기본값(채팅 모�
 
 ## 배포 및 이용 안내
 
-- 실행 파일은 추후 **GitHub Releases**를 통해 Windows 설치 패키지로 배포할 예정이다.
-- 코드 서명이 포함되지 않은 배포본은 Windows 설치 시 SmartScreen 경고가 표시될 수 있다. 경고가 표시되면 배포 출처를 확인한 뒤 설치를 진행한다.
+- Windows 실행 파일은 [GitHub Releases](https://github.com/NewplayerKOR/img-gen-studio/releases)에서 내려받을 수 있다.
+  - **설치 마법사 (`img-gen-studio_*_x64-setup.exe`)**: 권장 방식. 관리자 권한 없이 현재 사용자 영역에 설치하며 시작 메뉴·제거 항목 등록과 WebView2 확인을 자동으로 처리한다.
+  - **포터블 (`img-gen-studio_*_x64-portable.zip`)**: 압축 해제 후 `img-gen-studio.exe`를 바로 실행할 수 있다.
+  - 각 릴리즈에는 무결성 확인용 `SHA256SUMS.txt`를 함께 제공한다.
+- 코드 서명이 포함되지 않은 배포본은 Windows 설치 또는 첫 실행 시 SmartScreen 경고가 표시될 수 있다. 배포 출처와 체크섬을 확인한 뒤 `추가 정보 → 실행`으로 진행한다.
 - 채팅 및 이미지 생성 기능을 사용하려면 Google AI API 키를 직접 발급받아 설정 화면에 등록해야 하며, API 호출에 따른 과금은 사용자 계정에 청구된다.
+
+---
+
+## 라이선스
+
+이 프로젝트는 [MIT 라이선스](LICENSE)를 따른다.

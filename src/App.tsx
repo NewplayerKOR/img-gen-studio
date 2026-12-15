@@ -1358,7 +1358,7 @@ const SettingsSection = memo(function SettingsSection({
           <div className="about-brand">
             <img className="about-logo" src="/app-logo.png" alt="Img Gen Studio 로고" width={48} height={48} />
             <div className="about-meta">
-              <p className="inspector-info">Img Gen Studio 버전 0.1.0</p>
+              <p className="inspector-info">Img Gen Studio 버전 1.0.0 · MIT 라이선스</p>
               <p className="description">코드 서명이 없어 설치 시 Windows 경고가 뜰 수 있습니다</p>
             </div>
           </div>

@@ -1,8 +1,9 @@
 [package]
 name = "img-gen-studio"
-version = "0.1.0"
+version = "1.0.0"
 description = "AI 이미지 배치 생성기 - Tauri Rust 백엔드"
-authors = ["you"]
+authors = ["NewplayerKOR"]
+license = "MIT"
 edition = "2024"
 
 [lib]
