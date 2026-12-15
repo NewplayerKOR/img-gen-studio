@@ -1,0 +1,28 @@
+:root {
+  --stylex-injection: 0;
+}
+
+/* 확장 테마 토큰: TASK-PM-004에서 Astryx 토큰 이름 매핑을 확정함. 본 스켈레톤에서는 디자인 기준 색상을 CSS 변수로 등록함 */
+:root {
+  --color-paper: #f6f6f3;
+  --color-graphite: #22262b;
+  --color-silver: #c9ced4;
+  --color-accent: #2447e0;
+  --color-safelight-amber: #b45309;
+  --color-card-bg: #ffffff;
+}
+
+:root.app-dark,
+:root[data-theme="dark"] {
+  --color-paper: #1b1e24;
+  --color-graphite: #edeef0;
+  --color-silver: #3a3f47;
+  --color-accent: #8fa6ff;
+  --color-safelight-amber: #e8a33d;
+  --color-card-bg: #24272f;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-graphite);
+}

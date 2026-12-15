@@ -1,0 +1,32 @@
+[package]
+name = "img-gen-studio"
+version = "0.1.0"
+description = "AI 이미지 배치 생성기 - Tauri Rust 백엔드"
+authors = ["you"]
+edition = "2024"
+
+[lib]
+name = "img_gen_studio_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+keyring = "4.2.0"
+base64 = "0.23.1"
+tokio = { version = "1.54.2", features = ["rt-multi-thread", "time", "sync", "macros"] }
+reqwest = { version = "0.13.5", features = ["json"] }
+tauri-plugin-dialog = "2.9.0"
+chrono = "0.4.46"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp"] }
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = 3
+panic = "abort"
+strip = true

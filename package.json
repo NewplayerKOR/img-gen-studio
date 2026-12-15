@@ -1,0 +1,37 @@
+{
+  "name": "img-gen-studio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@astryxdesign/core": "0.7.23",
+    "@astryxdesign/theme-neutral": "0.7.23",
+    "@stylexjs/stylex": "0.19.2",
+    "@tauri-apps/api": "^2",
+    "@tauri-apps/plugin-dialog": "2.9.0",
+    "@tauri-apps/plugin-opener": "^2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@astryxdesign/build": "0.7.23",
+    "@babel/core": "7.29.19",
+    "@stylexjs/babel-plugin": "0.19.2",
+    "@stylexjs/unplugin": "0.19.2",
+    "@tauri-apps/cli": "^2",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^6.0.2",
+    "typescript": "~6.0.3",
+    "vite": "^8.0.16"
+  },
+  "allowScripts": {
+    "@astryxdesign/core@0.7.23": true
+  }
+}
